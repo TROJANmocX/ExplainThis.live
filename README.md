@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ExplainThis.live
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/Next.js-16-black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-blue)
+![Gemini API](https://img.shields.io/badge/AI-Gemini_Flash-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-First, run the development server:
+A clarity engine for the modern internet.
+
+![Application Screenshot](https://via.placeholder.com/1200x600/18181b/ffffff?text=ExplainThis.live+Interface)
+*(Screenshot placeholder - replaces with actual application UI)*
+
+## The Premise
+
+We live in an age of information abundance and comprehension scarcity. Legal documents, research papers, and technical documentation are frequently written in a dialect best described as "Hostile Professional."
+
+**ExplainThis.live** acts as a translation layer. It ingests complex text and outputs understanding, tailored to the reader's specific context—whether that requires the simplicity of a storybook or the brevity of an executive summary.
+
+## Technical Architecture
+
+This application acts as a conduit between user confusion and large language model reasoning.
+
+| Component | Technology | Rationale |
+|-----------|------------|-----------|
+| **Framework** | Next.js 16 (App Router) | Server-side stability and dynamic rendering capabilities. |
+| **Styling** | Tailwind CSS v4 | Semantic transparency; "glass" aesthetic without heavy runtime costs. |
+| **Intelligence** | Gemini Flash API | High-throughput semantic processing with low latency. |
+| **State** | React Hooks | Ephemeral, privacy-first state management. |
+
+## Key Features
+
+- [x] **Polymorphic Explanations**: Converts hostile text into 5 distinct comprehension levels (10yo, Beginner, Expert, Gossip, etc.).
+- [x] **Perceived Latency Optimization**: Deterministic "thinking" heuristics bridge the gap between user expectation and API inference time.
+- [x] **Stateless Privacy**: No database. No local storage. Input data is ephemeral by design.
+
+## Quick Start
+
+To inspect the mechanism locally:
 
 ```bash
+# 1. Clone the repository
+git clone https://github.com/yourusername/explainthis.live.git
+
+# 2. Enter diameter
+cd explainthis.live
+
+# 3. Install dependencies
+npm install
+
+# 4. Configure environment
+# Create .env.local and add: GEMINI_API_KEY=your_key_here
+
+# 5. Initialize engine
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Contributing
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+We welcome pull requests that increase clarity or reduce entropy. Please ensure all commits are devoid of emojis and adhere to the project's minimalist philosophy.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT. You are free to fork this project to interpret your own codebases.
