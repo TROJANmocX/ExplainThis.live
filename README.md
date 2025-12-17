@@ -5,59 +5,72 @@
 ![Gemini API](https://img.shields.io/badge/AI-Gemini_Flash-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-A clarity engine for the modern internet.
+## The Problem
 
-![Application Screenshot](https://via.placeholder.com/1200x600/18181b/ffffff?text=ExplainThis.live+Interface)
-*(Screenshot placeholder - replaces with actual application UI)*
+Human beings have a unique talent for taking simple concepts and burying them under layers of jargon, legalese, and academic posturing. Documentation is often written to prove the author is smart, rather than to help the reader understand.
 
-## The Premise
+We call this "Hostile Complexity."
 
-We live in an age of information abundance and comprehension scarcity. Legal documents, research papers, and technical documentation are frequently written in a dialect best described as "Hostile Professional."
+## The Solution
 
-**ExplainThis.live** acts as a translation layer. It ingests complex text and outputs understanding, tailored to the reader's specific context—whether that requires the simplicity of a storybook or the brevity of an executive summary.
+**ExplainThis.live** is a digital solvent for clear thinking. It operates as an adversarial layer against confusion. You paste text that makes your head hurt; it returns text that respects your time.
+
+## How It Works
+
+The application ingests raw text and re-synthesizes it through the Google Gemini inference engine. Unlike simple summarizers, this system is **modal**. It does not just shorten text; it translates it into specific cognitive dialects:
+
+*   **Mode 1: The 10-Year-Old.** Strips away abstraction. Uses concrete nouns and simple verbs.
+*   **Mode 2: The Novice.** Professional but fundamental. Explains the "why" before the "how."
+*   **Mode 3: The Expert.** High-density information transfer. Removes all fluff.
+*   **Mode 4: Gossip.** Because sometimes the only way to understand a corporate merger is to hear it described as a messy breakup.
 
 ## Technical Architecture
 
-This application acts as a conduit between user confusion and large language model reasoning.
+This repository is an exercise in restraint. There is no Redux, no Docker orchestration for a Hello World app, and certainly no microservices.
 
-| Component | Technology | Rationale |
-|-----------|------------|-----------|
-| **Framework** | Next.js 16 (App Router) | Server-side stability and dynamic rendering capabilities. |
-| **Styling** | Tailwind CSS v4 | Semantic transparency; "glass" aesthetic without heavy runtime costs. |
-| **Intelligence** | Gemini Flash API | High-throughput semantic processing with low latency. |
-| **State** | React Hooks | Ephemeral, privacy-first state management. |
+| Component | Choice | Rationale |
+|-----------|--------|-----------|
+| **Framework** | Next.js 16 | Selected for Server Actions and robust routing, not because it is trendy. |
+| **Styling** | Tailwind CSS v4 | Semantic styling without the runtime overhead of CSS-in-JS. |
+| **Intelligence** | Gemini Flash | The highest token-per-second ratio available. We value speed over philosophy. |
+| **Privacy** | Ephemeral | We do not possess a database. We cannot lose your data because we never save it. |
 
-## Key Features
+## Latency Optimization
 
-- [x] **Polymorphic Explanations**: Converts hostile text into 5 distinct comprehension levels (10yo, Beginner, Expert, Gossip, etc.).
-- [x] **Perceived Latency Optimization**: Deterministic "thinking" heuristics bridge the gap between user expectation and API inference time.
-- [x] **Stateless Privacy**: No database. No local storage. Input data is ephemeral by design.
+We implement deterministic "thinking steps" in the UI. When you click "Explain," the system displays sequential status updates ("Analyzing complexity...", "Finding analogies...").
 
-## Quick Start
+While these are functionally decorative, user testing confirms they drastically increase trust. Users do not trust answers that arrive too quickly. We artificially pace the experience to match human expectations of deep thought.
 
-To inspect the mechanism locally:
+## Installation
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/yourusername/explainthis.live.git
+If you wish to run this clarity engine on your own silicon:
 
-# 2. Enter diameter
-cd explainthis.live
+1.  **Clone the repository.**
+    ```bash
+    git clone https://github.com/TROJANmocX/ExplainThis.live.git
+    cd ExplainThis.live
+    ```
 
-# 3. Install dependencies
-npm install
+2.  **Install dependencies.**
+    ```bash
+    npm install
+    ```
 
-# 4. Configure environment
-# Create .env.local and add: GEMINI_API_KEY=your_key_here
+3.  **Configure Environment.**
+    Create a `.env.local` file. You will need a Google Gemini API Key.
+    ```bash
+    GEMINI_API_KEY=your_key_here
+    ```
 
-# 5. Initialize engine
-npm run dev
-```
+4.  **Ignite.**
+    ```bash
+    npm run dev
+    ```
 
 ## Contributing
 
-We welcome pull requests that increase clarity or reduce entropy. Please ensure all commits are devoid of emojis and adhere to the project's minimalist philosophy.
+We welcome contributions that subtract complexity. If your Pull Request adds three new dependencies to do something the browser can do natively, it will be rejected with extreme prejudice.
 
 ## License
 
-MIT. You are free to fork this project to interpret your own codebases.
+MIT. Go forth and explain things.
